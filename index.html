@@ -26,7 +26,7 @@
 
     <section class="bottom-section">
         <div class="bottom-content">
-            <h2>Про гурт</h2>
+            <h2 class="section-title section-title--burgundy section-title--left">Про гурт</h2>
             <p>
                 Måneskin — це італійський рок-гурт, створений у Римі у 2016 році. До складу входять вокалист Даміано Давід, басистка Вікторія Де Анджеліс, гітарист Томас Раджи та барабанщик Ітан Торкйо. Вони здобули світову славу після перемоги на пісенному конкурсі «Євробачення-2021» з піснею «Zitti e buoni».
             </p>
@@ -40,8 +40,8 @@
     </section>
 
     <section class="pluses-section">
-        <h2>Переваги та особливості гурту</h2>
-        <div class="pluses-grid">
+        <h2 class="section-title section-title--light">Переваги та особливості гурту</h2>
+        <div class="cards-grid">
             <div class="plus-item">
                 <span class="plus-icon"><i class="fa-solid fa-bolt"></i></span>
                 <p>Унікальний глем-рок стиль, що поєднує класичний рок із сучасними трендами та яскравими сценічними образами.</p>
@@ -69,10 +69,10 @@
         </div>
     </section>
 
-    <!-- ЛР3: Блок 1 (Scrinshots / Кадри та виступи) -->
+    <!-- ЛР3: Блок 1 (Screenshots / Кадри та виступи) -->
     <section class="screenshots-section">
-        <h2>Яскраві моменти та виступи</h2>
-        <div class="screenshots-grid">
+        <h2 class="section-title section-title--burgundy">Яскраві моменти та виступи</h2>
+        <div class="cards-grid screenshots-grid">
             <article class="screenshot-item">
                 <div class="screenshot-image">
                     <img src="images/eurov-win.png" alt="Перемога на Євробаченні 2021">
@@ -117,8 +117,8 @@
 
     <!-- ЛР3: Блок 2 (Reviews / Відгуки) -->
     <section class="reviews-section">
-        <h2>Відгуки слухачів та критиків</h2>
-        <div class="reviews-grid">
+        <h2 class="section-title section-title--navy">Відгуки слухачів та критиків</h2>
+        <div class="cards-grid">
             <article class="review-item">
                 <div class="review-avatar">
                     <img src="images/olena.svg" alt="Олена К.">
@@ -157,6 +157,62 @@
                     <p class="review-quote">«Рідкісний випадок, коли молодий гурт звучить наживо навіть потужніше, ніж у студійному записі. Неймовірна зіграність усіх чотирьох учасників!»</p>
                     <span class="review-author">Артем Д., звукорежисер</span>
                 </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ЛР4: Блок тарифів / наборів (Flexbox) -->
+    <section class="pricing-section">
+        <h2 class="section-title section-title--burgundy">Обери свій квиток або набір</h2>
+        <div class="pricing-grid">
+            <!-- Картка 1 (найменша висота, вирівняна по низу) -->
+            <article class="pricing-card">
+                <div class="pricing-card-header">Standart</div>
+                <div class="pricing-price">$100</div>
+                <ol class="pricing-list">
+                    <li>Квиток у фан-зону на шоу</li>
+                    <li>Електронний постер туру</li>
+                    <li>Доступ до раннього пресейлу</li>
+                    <li>Фірмовий браслет Måneskin</li>
+                    <li>Набір стікерів та медіаторів</li>
+                </ol>
+                <a href="#buy-standart" class="pricing-btn">BUY</a>
+            </article>
+
+            <!-- Картка 2 (середня висота) -->
+            <article class="pricing-card">
+                <div class="pricing-card-header">Premium</div>
+                <div class="pricing-price">$150</div>
+                <ol class="pricing-list">
+                    <li>Квиток у VIP-зону біля сцени</li>
+                    <li>Вініловий альбом «RUSH!»</li>
+                    <li>Футболка з логотипом туру</li>
+                    <li>Окремий вхід без черги</li>
+                    <li>Набір стікерів та медіаторів</li>
+                    <li>Доступ до ексклюзивного бекстейджу</li>
+                    <li>Знижка 15% на офіційний мерч</li>
+                    <li>Цифровий запис живого сету</li>
+                </ol>
+                <a href="#buy-premium" class="pricing-btn">BUY</a>
+            </article>
+
+            <!-- Картка 3 (найбільша висота) -->
+            <article class="pricing-card">
+                <div class="pricing-card-header">Lux</div>
+                <div class="pricing-price">$200</div>
+                <ol class="pricing-list">
+                    <li>Максимальний VIP-пакет із найкращими місцями</li>
+                    <li>Колекційний бокс-сет усіх альбомів</li>
+                    <li>Шкіряна куртка або худі лімітованої серії</li>
+                    <li>Автографи учасників гурту</li>
+                    <li>Фірмовий шопер та кепка</li>
+                    <li>Доступ до закритої afterparty</li>
+                    <li>Пріоритетна підтримка та доставка</li>
+                    <li>Ексклюзивний фотобук із гастролей</li>
+                    <li>Гравюра з лімітованого тиражу</li>
+                    <li>Спеціальний подарунок від команди</li>
+                </ol>
+                <a href="#buy-lux" class="pricing-btn">BUY</a>
             </article>
         </div>
     </section>

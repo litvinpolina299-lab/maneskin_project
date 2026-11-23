@@ -5,6 +5,43 @@ body {
     color: #333333;
 }
 
+/* Спільні стилі заголовків та сіток (оптимізація CSS за додатковим завданням) */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    text-align: center;
+    margin: 0 0 40px 0;
+    font-weight: 900;
+}
+
+.section-title--left {
+    font-size: 36px;
+    text-align: left;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.section-title--burgundy {
+    color: #5C1D24;
+}
+
+.section-title--light {
+    color: #F0EDEE;
+}
+
+.section-title--navy {
+    color: #000033;
+}
+
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
 /* Верхня секція */
 .top-section {
     background-color: #000033;
@@ -46,7 +83,7 @@ body {
 }
 
 .features-list li i {
-    color: #8C2332; 
+    color: #8C2332;
 }
 
 .top-image-box {
@@ -78,15 +115,6 @@ body {
 
 .bottom-content {
     flex: 1;
-}
-
-.bottom-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 36px;
-    color: #5C1D24;
-    margin-top: 0;
-    margin-bottom: 20px;
-    font-weight: 900;
 }
 
 .bottom-content p {
@@ -122,24 +150,6 @@ body {
     border-top: 4px solid #5C1D24;
 }
 
-.pluses-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px;
-    color: #F0EDEE;
-    text-align: center;
-    margin: 0 0 40px 0;
-    font-weight: 900;
-}
-
-.pluses-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 30px 40px;
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
 .plus-item {
     display: flex;
     align-items: flex-start;
@@ -158,14 +168,8 @@ body {
     background-color: #8C2332;
     color: #ffffff;
     font-size: 16px;
-    border-radius: 0;
     line-height: 1;
-    margin-top: 0;
     flex-shrink: 0;
-}
-
-.plus-icon i {
-    color: #ffffff;
 }
 
 .plus-item p {
@@ -173,32 +177,17 @@ body {
     font-size: 15px;
     line-height: 1.55;
     color: #D1CFCF;
-    padding-top: 0;
 }
 
 /* ЛР3: Блок 1 (Screenshots) */
 .screenshots-section {
-    background-color: #ffffff;
+    background-color: #EBE9EC;
     padding: 60px 80px;
     border-top: 4px solid #5C1D24;
 }
 
-.screenshots-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px;
-    color: #5C1D24;
-    text-align: center;
-    margin: 0 0 40px 0;
-    font-weight: 900;
-}
-
 .screenshots-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 35px 40px;
-    max-width: 1100px;
-    margin: 0 auto;
+    row-gap: 35px;
 }
 
 .screenshot-item {
@@ -247,24 +236,6 @@ body {
     border-top: 4px solid #000033;
 }
 
-.reviews-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px;
-    color: #000033;
-    text-align: center;
-    margin: 0 0 40px 0;
-    font-weight: 900;
-}
-
-.reviews-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 30px 40px;
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
 .review-item {
     display: flex;
     align-items: flex-start;
@@ -277,7 +248,7 @@ body {
     width: 75px;
     height: 75px;
     border-radius: 50%;
-    background-color:rgb(255, 255, 255);
+    background-color: #ffffff;
     overflow: hidden;
     flex-shrink: 0;
     border: 3px solid #8C2332;
@@ -298,7 +269,6 @@ body {
     flex: 1;
 }
 
-/* Декоративний трикутник зліва від блоку відгуку */
 .review-bubble::before {
     content: "";
     position: absolute;
@@ -324,4 +294,81 @@ body {
     font-size: 13px;
     font-weight: bold;
     color: #8C2332;
+}
+
+/* ЛР4: Блок тарифів / наборів (Flexbox) */
+.pricing-section {
+    background-color: #EBE9EC;
+    padding: 60px 80px;
+    border-top: 4px solid #5C1D24;
+}
+
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Нова властивість flexbox — вирівнювання карток по нижньому краю */
+    gap: 32px;
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    flex: 1 1 280px;
+    max-width: 340px;
+    background-color: #000033;
+    color: #D1CFCF;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(0, 0, 51, 0.25);
+    border-top: 4px solid #8C2332;
+}
+
+.pricing-card-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #F0EDEE;
+    text-align: center;
+    padding: 20px 16px;
+}
+
+.pricing-price {
+    background-color: #ffffff;
+    color: #000033;
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 900;
+    text-align: center;
+    padding: 18px 16px;
+}
+
+.pricing-list {
+    list-style-position: inside;
+    margin: 0;
+    padding: 22px 24px 26px 24px;
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #D1CFCF;
+}
+
+.pricing-list li {
+    margin-bottom: 4px;
+}
+
+.pricing-btn {
+    display: block;
+    margin: auto 24px 24px 24px;
+    padding: 12px 16px;
+    background-color: #8C2332;
+    color: #F0EDEE;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease;
+}
+
+.pricing-btn:hover {
+    background-color: #5C1D24;
 }
